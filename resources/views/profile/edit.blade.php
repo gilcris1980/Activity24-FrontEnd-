@@ -1,0 +1,31 @@
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="font-semibold text-xl text-cyan-400 leading-tight">
+            {{ __('USER_PROFILE_SYSTEM') }}
+        </h2>
+    </x-slot>
+
+    <div class="py-12 bg-black">
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-6">
+            
+            <div class="p-4 sm:p-8 bg-slate-900 border border-cyan-900 shadow-[0_0_15px_rgba(0,243,255,0.1)] sm:rounded-lg">
+                <div class="max-w-xl text-white">
+                    @include('profile.partials.update-profile-information-form')
+                </div>
+            </div>
+
+            <div class="p-4 sm:p-8 bg-slate-900 border border-cyan-900 shadow-[0_0_15px_rgba(0,243,255,0.1)] sm:rounded-lg">
+                <div class="max-w-xl text-white">
+                    @include('profile.partials.update-password-form')
+                </div>
+            </div>
+
+            <div class="p-4 sm:p-8 bg-slate-900 border border-red-900 shadow-[0_0_15px_rgba(255,0,0,0.1)] sm:rounded-lg">
+                <div class="max-w-xl text-white">
+                    @include('profile.partials.delete-user-form')
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</x-app-layout>
